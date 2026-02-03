@@ -1,6 +1,6 @@
 def main():
     name = input("Ingresa tu nombre: ")
-    print("Hola mundo")
+    print(f"Hola {name}!")
 
 
 if __name__ == "__main__":
